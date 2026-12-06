@@ -44,5 +44,5 @@ Download the Python file and run:
 GitHub: https://github.com/KobiKobi-1
 
 
-Created as a beginner learning project with AI assistance.
+
 
